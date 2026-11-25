@@ -25,5 +25,14 @@
   "advisories_added": 1,
   "notes": "New: European Commission AI-assisted attack, Bell Canada 'agentic' breach (both AI Suspected), FinCEN, Fugaku, Infoblox vendor breach, Suzlon. Updated INC-001 (sanctions timing), INC-013 (Equinor attack stopped) and INC-018 (USDA partial restoration); also synced 9 rows from the 23 Nov sweep that had not reached GitHub.",
   "unreachable_sites": "techcabal.com; guardian.ng; leadership.ng; washingtonpost.com; cnn.com; ic3.gov (FBI ARTEX advisory PDF); industrialcyber.co"
+ },
+ {
+  "sweep_date": "2026-11-25 15:27",
+  "kind": "On-demand",
+  "window": "2026-11-24 to 2026-11-25",
+  "incidents_added": 3,
+  "advisories_added": 0,
+  "notes": "Catch-up check: dashboard and GitHub already in sync after the earlier 25 Nov sweep. New: Check Point management-server campaign (GreyNoise, AI Suspected), CIA/ODNI unclassified system breach, claimed Kenya eCitizen breach.",
+  "unreachable_sites": "bleepingcomputer.com (Check Point article); thehill.com; blog.google (ccTLD registry hijacks incl. Ghana .gh / Sierra Leone .sl)"
  }
 ]
