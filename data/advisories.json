@@ -62,5 +62,29 @@
   "advisory": "Expects sophisticated fully autonomous AI attacks within six months",
   "relates_to": "INC-009",
   "source_url": "https://bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon"
+ },
+ {
+  "date": "2026-11-16",
+  "issuer": "EU (High Representative Kaja Kallas, Foreign Affairs Council)",
+  "region": "Europe",
+  "advisory": "EU says it is preparing further sanctions on Iran over the refrigeration attacks on French supermarkets; targets not yet named",
+  "relates_to": "INC-001",
+  "source_url": "https://www.cio.de/article/4249550/kuehlsystem-hack-eu-schlaegt-mit-neuen-iran-sanktionen-zurueck.html"
+ },
+ {
+  "date": "2026-11-17",
+  "issuer": "CISA",
+  "region": "USA",
+  "advisory": "Puppet Enterprise flaw CVE-2026-115731 added to the Known Exploited Vulnerabilities catalogue; federal fix deadline 1 Dec 2026",
+  "relates_to": "INC-012",
+  "source_url": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html"
+ },
+ {
+  "date": "2026-11-16",
+  "issuer": "French Foreign Minister Jean-Noël Barrot",
+  "region": "France / EU",
+  "advisory": "Says he is confident EU sanctions on those responsible for the supermarket refrigeration attacks will be agreed at the 14 Dec foreign ministers' meeting; no targets named",
+  "relates_to": "INC-001",
+  "source_url": "https://www.timesofisrael.com/france-says-it-expects-eu-to-issue-sanctions-on-iran-in-december-over-fridge-hack/"
  }
 ]

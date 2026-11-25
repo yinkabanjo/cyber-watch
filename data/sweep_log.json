@@ -7,5 +7,23 @@
   "advisories_added": 8,
   "notes": "Baseline built from public reporting. Microsoft outage included for context only (not an attack).",
   "unreachable_sites": "None"
+ },
+ {
+  "sweep_date": "2026-11-23 06:32",
+  "kind": "Scheduled weekly",
+  "window": "2026-11-18 to 2026-11-23",
+  "incidents_added": 9,
+  "advisories_added": 2,
+  "notes": "New: Amazon-reported AI-agent zero-day exploitation (Proven), USDA and FBI NCIC intrusions, Equinor, MUFG/PLAID and Chase vendor breaches; late pick-ups of the Nigerian bank wave (13 Nov) and Puppet KEV (17 Nov). Updated INC-001 (EU sanctions being prepared) and INC-002 (restoration status, financial impact).",
+  "unreachable_sites": "techcabal.com (Nigerian bank attacks article); france24.com (USDA/FBI report)"
+ },
+ {
+  "sweep_date": "2026-11-25 15:24",
+  "kind": "Scheduled weekly",
+  "window": "2026-11-22 to 2026-11-25",
+  "incidents_added": 6,
+  "advisories_added": 1,
+  "notes": "New: European Commission AI-assisted attack, Bell Canada 'agentic' breach (both AI Suspected), FinCEN, Fugaku, Infoblox vendor breach, Suzlon. Updated INC-001 (sanctions timing), INC-013 (Equinor attack stopped) and INC-018 (USDA partial restoration); also synced 9 rows from the 23 Nov sweep that had not reached GitHub.",
+  "unreachable_sites": "techcabal.com; guardian.ng; leadership.ng; washingtonpost.com; cnn.com; ic3.gov (FBI ARTEX advisory PDF); industrialcyber.co"
  }
 ]
