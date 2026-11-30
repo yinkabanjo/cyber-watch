@@ -86,5 +86,21 @@
   "advisory": "Says he is confident EU sanctions on those responsible for the supermarket refrigeration attacks will be agreed at the 14 Dec foreign ministers' meeting; no targets named",
   "relates_to": "INC-001",
   "source_url": "https://www.timesofisrael.com/france-says-it-expects-eu-to-issue-sanctions-on-iran-in-december-over-fridge-hack/"
+ },
+ {
+  "date": "2026-11-29",
+  "issuer": "Bank of Ghana",
+  "region": "Ghana",
+  "advisory": "Confirms cyber attacks on financial-sector entities behind payment outages; temporarily lowers daily mobile-money and bank transaction limits, sets agent limits, extends banking hours and lists fallback channels (ATM, USSD, GhanaPay, branches)",
+  "relates_to": "INC-029",
+  "source_url": "https://3news.com/business/banking/bog-cyber-attacks-transaction-limits"
+ },
+ {
+  "date": "2026-11-29",
+  "issuer": "Cyber Security Authority (Ghana)",
+  "region": "Ghana",
+  "advisory": "Says it is working with BoG, banks, GhIPSS and telcos to contain the attacks, warns of action against institutions breaching the Cybersecurity Act 2020, and urges the public never to share PINs or OTPs",
+  "relates_to": "INC-029",
+  "source_url": "https://3news.com/business/banking/csa-statement-bank-cyber-attacks"
  }
 ]

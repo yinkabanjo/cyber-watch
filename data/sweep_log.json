@@ -34,5 +34,14 @@
   "advisories_added": 0,
   "notes": "Catch-up check: dashboard and GitHub already in sync after the earlier 25 Nov sweep. New: Check Point management-server campaign (GreyNoise, AI Suspected), CIA/ODNI unclassified system breach, claimed Kenya eCitizen breach.",
   "unreachable_sites": "bleepingcomputer.com (Check Point article); thehill.com; blog.google (ccTLD registry hijacks incl. Ghana .gh / Sierra Leone .sl)"
+ },
+ {
+  "sweep_date": "2026-11-30 07:10",
+  "kind": "Scheduled weekly",
+  "window": "2026-11-24 to 2026-11-30",
+  "incidents_added": 8,
+  "advisories_added": 2,
+  "notes": "New: Ghana bank/mobile-money outages confirmed as cyber attacks by BoG, Eclipse claim on Ghana's aviation regulator, US Air Force Cloud One, FIFA, 1Password, Drupal and GeoServer exploitation, late pick-up of the wfx-loot GitHub campaign. Updated INC-027 (NGA also affected per Fortune/NYT).",
+  "unreachable_sites": "cisa.gov (KEV alerts of 24 and 25 Nov); bleepingcomputer.com (1Password article); hpcwire.com (RIKEN 430-keys update)"
  }
 ]
