@@ -43,5 +43,14 @@
   "advisories_added": 2,
   "notes": "New: Ghana bank/mobile-money outages confirmed as cyber attacks by BoG, Eclipse claim on Ghana's aviation regulator, US Air Force Cloud One, FIFA, 1Password, Drupal and GeoServer exploitation, late pick-up of the wfx-loot GitHub campaign. Updated INC-027 (NGA also affected per Fortune/NYT).",
   "unreachable_sites": "cisa.gov (KEV alerts of 24 and 25 Nov); bleepingcomputer.com (1Password article); hpcwire.com (RIKEN 430-keys update)"
+ },
+ {
+  "sweep_date": "2026-12-07 06:43",
+  "kind": "Scheduled weekly",
+  "window": "2026-11-29 to 2026-12-07",
+  "incidents_added": 8,
+  "advisories_added": 5,
+  "notes": "New: Woolworths 14m-record breach, Transnet port malware, UK DWP and Swiss AI-agent attacks, Microsoft's AI-assisted ISP intrusion (AI Proven), Azure APIM/PingIDM KEV, Greek taxpayer platform, Air Creebec. Updated INC-029 (Ghana: task force, largely contained, AI now Suspected). Many leads (Canada government, DoorDash, LifeStance, Monash IVF, BRED, OpenEMR, Poland wastewater) could not be verified this run.",
+  "unreachable_sites": "cisa.gov (KEV alerts 3-4 Dec; agentic frameworks alert 30 Nov); ic3.gov; reuters.com; cbc.ca; canada.ca; politico.eu; help.doordash.com; techcrunch.com (LifeStance); abc.net.au; abcnews.com; therecord.media (BRED); aa.com.tr; ctvnews.ca; vulncheck.com; theregister.com (OpenEMR); thehackernews.com (Rejetto HFS); kyivindependent.com; cyberdefence24.pl; zataz.com; securitystudies.info; neoskosmos.com; darkreading.com; bloomberg.com"
  }
 ]
