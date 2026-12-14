@@ -142,5 +142,69 @@
   "advisory": "Confirms first attacks by AI agents on Swiss organisations including critical infrastructure; advises fewer internet-facing systems, prompt patching and multi-factor authentication",
   "relates_to": "INC-040",
   "source_url": "https://swissinfo.ch/eng/swiss-ai/switzerland-reports-first-ai-based-cyberattacks-on-critical-infrastructure/92440400"
+ },
+ {
+  "date": "2026-12-07",
+  "issuer": "CISA",
+  "region": "United States",
+  "advisory": "Adds Microsoft Exchange OWA flaw CVE-2026-145693 to the Known Exploited Vulnerabilities catalog; federal agencies to mitigate by 10 Dec",
+  "relates_to": "INC-049",
+  "source_url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
+ },
+ {
+  "date": "2026-12-03",
+  "issuer": "Ghana Ministry of Communications (Minister Sam George)",
+  "region": "Ghana",
+  "advisory": "Tells Parliament six persons of interest arrested over the financial-sector attacks; plans to designate payment providers and e-money issuers as critical information infrastructure",
+  "relates_to": "INC-029",
+  "source_url": "https://www.graphic.com.gh/news/general-news/cyberattacks-6-arrested-8-banks-yet-to-restore-online-services-sam-george-tells-parliament.html"
+ },
+ {
+  "date": "2026-12-09",
+  "issuer": "UK Government (Security Minister Dan Jarvis)",
+  "region": "United Kingdom",
+  "advisory": "Launches 40-point cyber action plan incl. a ban on ransom payments by public bodies and critical infrastructure and mandatory ransomware reporting; urges citizens to use passkeys or two-step verification, back up files and follow the Be Ready campaign; names Russia, China and Iran as threats",
+  "relates_to": "Preparedness",
+  "source_url": "https://www.aol.co.uk/articles/uks-major-ai-cyber-action-154934000.html"
+ },
+ {
+  "date": "2026-12-10",
+  "issuer": "Danish Agency for Public Security",
+  "region": "Denmark",
+  "advisory": "Raises the threat of destructive cyberattacks against Denmark from medium to high, saying Russia would probably attempt them; cybercrime and espionage threat remains at the highest level; new protective measures promised",
+  "relates_to": "Preparedness",
+  "source_url": "https://cphpost.dk/2026-12-10/news/round-up/denmark-warns-cyber-threat-has-reached-highest-level-yet/"
+ },
+ {
+  "date": "2026-12-09",
+  "issuer": "Amazon Web Services (threat intelligence)",
+  "region": "Global",
+  "advisory": "Reports AI-targeted exploit attempts up about 800% in 2026 and an intrusion on a decoy server it believes, with moderate confidence, was run by an autonomous AI agent; advises keeping AI model and MCP servers off the public internet and limiting agent permissions",
+  "relates_to": "Preparedness",
+  "source_url": "https://citizen.digital/article/ai-targeted-cyberattacks-surge-800-as-hackers-deploy-autonomous-agents-aws-report-n395360"
+ },
+ {
+  "date": "2026-12-10",
+  "issuer": "CISA",
+  "region": "USA",
+  "advisory": "Urges immediate patching of the NemesIIS ASP.NET flaw CVE-2026-142748, then adds IIS flaw CVE-2026-105519 and FortiManager/FortiAnalyzer flaw CVE-2026-147577 to the KEV catalogue with a 13 Dec federal deadline",
+  "relates_to": "INC-059; INC-060; INC-061",
+  "source_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+ },
+ {
+  "date": "2026-12-10",
+  "issuer": "Prime Minister of Canada (Mark Carney)",
+  "region": "Canada",
+  "advisory": "Says Canada will strike back with its own cyber capabilities if it can identify who is behind attacks on government systems; a new foreign intelligence service is planned",
+  "relates_to": "INC-071",
+  "source_url": "https://www.bnnbloomberg.ca/business/technology/2026/12/10/we-will-attack-you-pm-carney-says-canada-will-hit-back-at-cyberattacks/"
+ },
+ {
+  "date": "2026-12-11",
+  "issuer": "UK Government",
+  "region": "UK",
+  "advisory": "Says it is urgently investigating a possible exposure of British nationals' passport data held in foreign immigration databases; images did not come from UK systems",
+  "relates_to": "INC-058",
+  "source_url": "https://itv.com/news/2026-12-11/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents"
  }
 ]

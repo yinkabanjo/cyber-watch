@@ -52,5 +52,23 @@
   "advisories_added": 5,
   "notes": "New: Woolworths 14m-record breach, Transnet port malware, UK DWP and Swiss AI-agent attacks, Microsoft's AI-assisted ISP intrusion (AI Proven), Azure APIM/PingIDM KEV, Greek taxpayer platform, Air Creebec. Updated INC-029 (Ghana: task force, largely contained, AI now Suspected). Many leads (Canada government, DoorDash, LifeStance, Monash IVF, BRED, OpenEMR, Poland wastewater) could not be verified this run.",
   "unreachable_sites": "cisa.gov (KEV alerts 3-4 Dec; agentic frameworks alert 30 Nov); ic3.gov; reuters.com; cbc.ca; canada.ca; politico.eu; help.doordash.com; techcrunch.com (LifeStance); abc.net.au; abcnews.com; therecord.media (BRED); aa.com.tr; ctvnews.ca; vulncheck.com; theregister.com (OpenEMR); thehackernews.com (Rejetto HFS); kyivindependent.com; cyberdefence24.pl; zataz.com; securitystudies.info; neoskosmos.com; darkreading.com; bloomberg.com"
+ },
+ {
+  "sweep_date": "2026-12-10 16:45",
+  "kind": "Scheduled weekly",
+  "window": "2026-12-06 to 2026-12-10",
+  "incidents_added": 13,
+  "advisories_added": 5,
+  "notes": "New: LG Energy Solution global plant shutdown, Standard Chartered digital banking suspension (incl. Nigeria, Ghana, Kenya), Munich Re, NHN Cloud, Exchange OWA zero-day (KEV), Clinique Bizet, plus late pick-ups DoorDash (AI Suspected), Foxconn, CHU Bordeaux, Handala jail hack, Principal, Osaic and CyberAv3ngers. Updated INC-029 (Ghana arrests), INC-037 (10.3m Woolworths records offered for sale), INC-038 (Transnet terminals at ~70%), INC-039 (Universal Credit back online).",
+  "unreachable_sites": "securityboulevard.com (Daily OT Security News 10 Dec); bleepingcomputer.com (Osaic article); dev.to (AI Attack Watch 10 Dec); guardian.ng (Nigerian banking system security article); runtimewire.com (NHN Cloud article, no content)"
+ },
+ {
+  "sweep_date": "2026-12-14 06:44",
+  "kind": "Scheduled weekly",
+  "window": "2026-12-09 to 2026-12-14",
+  "incidents_added": 15,
+  "advisories_added": 3,
+  "notes": "New: Nigeria Immigration Service passport exposure (six countries), NemesIIS IIS mass exploitation with ARTEX AI agents (AI Proven), Group-IB AI agent heist (AI Proven), US Cyber Command, State Dept SHIFTS, 17-state unemployment attacks, Australia Post, second Woolworths incident, Ryanair/APEXX, Nestle, Canada export-controls breach, plus IIS/Fortinet KEV flaws and the Azure outage (not an attack). Updated INC-019 and INC-027 (AI Suspected, China-linked per NYT), INC-037, INC-047, INC-049 (patched) and INC-051 (273.9m emails, The Cabal claim). Dashboard rows from the 10 Dec sweep were merged back into GitHub.",
+  "unreachable_sites": "theregister.com; securityweek.com (FortiManager); infosecurity-magazine.com; nestle.com; bleepingcomputer.com; apnews.com; nbcnews.com; wired.com; eaton-works.com; forbes.com; cnn.com; federalnewsnetwork.com; therecord.media; npr.org; nj.gov; abc.net.au; nine.com.au; theguardian.com; helpnetsecurity.com (Woolworths); bloomberg.com; news.sky.com; databreaches.net; techcrunch.com; haveibeenpwned.com; theverge.com; thecanadianpressnews.ca; businessday.ng; upi.com; hackmageddon.com (timeline did not render)"
  }
 ]
